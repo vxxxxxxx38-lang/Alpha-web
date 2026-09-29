@@ -1,24 +1,12 @@
-# Aller dans votre projet ou créer un dossier temporaire pour le site web
-cd ~
-git clone https://github.com/vxxxxxxx38-lang/Alpha-web.git
-cd Alpha-web
-
-# Créer un fichier index.html minimal
-cat <<'EOF' > index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alpha Nexus</title>
 </head>
 <body>
     <h1>Welcome to Alpha Nexus</h1>
-    <p>Software development showcase and portfolio.</p>
+    <p>Personal developer portfolio and software development showcase.</p>
 </body>
 </html>
-EOF
-
-# Envoyer le fichier sur GitHub
-git add index.html
-git commit -m "Add index.html"
-git push origin main
